@@ -1,6 +1,6 @@
 # Poulpe : téléchargements
 
-Poulpe est un organiseur de projets pour Windows et Linux. Vos projets restent
+Poulpe est un organiseur de projets pour Windows, macOS et Linux. Vos projets restent
 des dossiers sur votre disque, avec leurs notes, tâches, agenda et comptes
 rendus de réunion, et une messagerie chiffrée de bout en bout pour échanger
 avec d'autres utilisateurs.
@@ -26,12 +26,25 @@ complémentaires*, puis sur *Exécuter quand même*.
 sudo apt install ./poulpe_X.Y.Z-1_amd64.deb
 ```
 
+**macOS 11 et plus, Apple Silicon et Intel** : téléchargez
+`poulpe-X.Y.Z-macos-universal.zip`, ouvrez-le, puis glissez Poulpe dans le
+dossier Applications. L'application n'est pas encore validée par Apple : au
+premier lancement, macOS la bloque. Allez dans *Réglages Système*, puis
+*Confidentialité et sécurité*, et cliquez sur *Ouvrir quand même*.
+
+C'est la première version pour Mac : en réunion, seul le micro est enregistré,
+pas le son de l'ordinateur, et le temps passé ne se compte que dans Poulpe.
+
 ## Mettre à jour
 
 À partir de la version 1.7, Poulpe signale lui-même chaque nouvelle version :
 un bandeau s'affiche, et « Mettre à jour » télécharge l'installeur depuis cette
 page, vérifie son empreinte puis le lance. Depuis une version plus ancienne,
 installez la dernière version une fois à la main, comme ci-dessus.
+
+Sur macOS, le bandeau signale la nouvelle version, mais ne l'installe pas :
+téléchargez-la ici et remplacez l'application. Vos projets et vos réglages sont
+conservés.
 
 ## Vérifier le fichier téléchargé
 
@@ -40,6 +53,7 @@ doit être identique à celle de sa ligne :
 
 - Windows (PowerShell) : `Get-FileHash .\poulpe-X.Y.Z-x86_64.msi`
 - Linux : `sha256sum -c SHA256SUMS --ignore-missing`
+- macOS : `shasum -a 256 poulpe-X.Y.Z-macos-universal.zip`
 
 ## Vous avez reçu une invitation ?
 
