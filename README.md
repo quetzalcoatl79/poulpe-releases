@@ -32,8 +32,9 @@ dossier Applications. L'application n'est pas encore validée par Apple : au
 premier lancement, macOS la bloque. Allez dans *Réglages Système*, puis
 *Confidentialité et sécurité*, et cliquez sur *Ouvrir quand même*.
 
-C'est la première version pour Mac : en réunion, seul le micro est enregistré,
-pas le son de l'ordinateur, et le temps passé ne se compte que dans Poulpe.
+En réunion, le son de l'ordinateur s'enregistre à partir de macOS 14.4 (Poulpe
+1.11) ; avant, seul le micro est enregistré. Sur Mac, le temps passé ne se
+compte que dans Poulpe.
 
 ## Mettre à jour
 
